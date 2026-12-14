@@ -1,0 +1,20 @@
+{
+  "tested_architectures": [
+    "LSTM-XGBoost",
+    "Attention-Spearman-LSTM-XGBoost"
+  ],
+  "optimization_methods": [
+    "Random Search",
+    "TPE",
+    "TPE + Hyperband (BOHB-inspired)"
+  ],
+  "n_trials_per_pair": 8,
+  "max_epochs": 35,
+  "seed": 42,
+  "tuning_scope": "chronological folds entirely within training",
+  "validation": "outer validation used only after optimizer selection; exploratory",
+  "test_labels_accessed": false,
+  "hyperband_definition": "TPE sampler + staged neural epoch budgets + Optuna HyperbandPruner; BOHB-inspired comparison, NOT an exact Falkner et al. BOHB reproduction",
+  "comparability": "Same search space and proposed trial count, but pruned trials use less compute; wall-clock budgets are not equal",
+  "research_limitation": "Already inspected outer validation is not an independent final test."
+}

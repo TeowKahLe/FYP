@@ -1,0 +1,51 @@
+{
+  "selected_feature_configuration": "Momentum",
+  "selection_metric": "lowest mean RMSE across two chronological folds inside TRAIN",
+  "outer_validation_used_for_selection": false,
+  "test_labels_used": false,
+  "tuned_architecture": "Attention-Spearman-LSTM-XGBoost",
+  "tuned_parameters_from_step07": {
+    "optimizer": "Random Search",
+    "inner_cv_rmse": 1.426113600933924,
+    "source": "results\\hybrid_optimization_comparison\\optimization_summary.csv",
+    "training_budget_source": "results\\hybrid_optimization_comparison\\methodology_manifest.json",
+    "tuned_parameters": {
+      "batch_size": 32,
+      "dropout": 0.26983851298409633,
+      "learning_rate": 0.0007616907478441681,
+      "max_depth": 2,
+      "min_child_weight": 8,
+      "n_estimators": 100,
+      "reg_lambda": 2.75074798128426,
+      "spearman_k": 12,
+      "units": 32,
+      "xgb_learning_rate": 0.010750512925563078
+    },
+    "effective_settings": {
+      "lookback": 30,
+      "units": 32,
+      "dropout": 0.26983851298409633,
+      "learning_rate": 0.0007616907478441681,
+      "batch_size": 32,
+      "epochs": 35,
+      "patience": 7,
+      "spearman_k": 12,
+      "n_estimators": 100,
+      "max_depth": 2,
+      "xgb_learning_rate": 0.010750512925563078,
+      "min_child_weight": 8,
+      "subsample": 0.85,
+      "colsample_bytree": 0.85,
+      "reg_lambda": 2.75074798128426,
+      "seed": 42
+    }
+  },
+  "feature_groups_evaluated": [
+    "Existing Features",
+    "Momentum",
+    "Returns",
+    "EMA",
+    "Momentum + Returns + EMA"
+  ],
+  "note": "Exploratory research; prior tuning results and outer validation were previously viewed"
+}

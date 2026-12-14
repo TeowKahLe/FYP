@@ -1,0 +1,4 @@
+split,rows,first_feature_date,last_feature_date,first_target_date,last_target_date
+train,2175,2013-03-15,2021-08-17,2013-03-18,2021-08-18
+validation,309,2021-08-19,2022-10-26,2021-08-20,2022-10-27
+test,623,2022-10-28,2025-03-28,2022-10-31,2025-03-31

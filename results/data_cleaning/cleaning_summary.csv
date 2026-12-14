@@ -1,0 +1,6 @@
+source,raw_rows,removed_invalid_date,removed_outside_period,rows_missing_required,rows_nonpositive,rows_invalid_high_low,review_close_outside_range,review_open_outside_range,removed_invalid_or_out_of_period,duplicate_rows_removed,conflicting_duplicate_dates,clean_rows,first_date,last_date,input_file
+brent,3162,0,0,0,0,0,0,0,0,0,0,3162,2013-01-02,2025-03-31,Brent Oil Futures Historical Data.csv
+gpr,15281,0,10809,0,2,0,0,0,10810,0,0,4471,2013-01-02,2025-03-31,data_gpr_daily_recent.xls
+usd_index,3194,0,0,147,0,0,0,0,147,0,0,3047,2013-01-02,2025-03-31,DTWEXBGS.csv
+us_crude_inventory,2301,0,1662,0,0,0,0,0,1662,0,0,639,2013-01-04,2025-03-28,Weekly_U.S._Ending_Stocks_of_Crude_Oil.csv
+opec_production,459,0,313,0,0,0,0,0,313,0,0,146,2013-02-01,2025-03-01,OPEC oil production.csv

@@ -1,0 +1,153 @@
+{
+  "scope": "Training-only chronological fold comparison; no test.csv or validation.csv read",
+  "horizons": [
+    1,
+    5,
+    20,
+    60,
+    120
+  ],
+  "folds": [
+    0.6,
+    0.8
+  ],
+  "stages": [
+    [
+      "01 LSTM baseline",
+      "lstm",
+      false,
+      false,
+      "default",
+      "Baseline"
+    ],
+    [
+      "02 XGBoost baseline",
+      "xgb",
+      false,
+      false,
+      "default",
+      "Baseline"
+    ],
+    [
+      "03 LSTM-XGBoost baseline",
+      "hybrid",
+      false,
+      false,
+      "default",
+      "Hybrid"
+    ],
+    [
+      "04 LSTM-XGBoost tuned",
+      "hybrid",
+      false,
+      false,
+      "base_tuned",
+      "Tuned"
+    ],
+    [
+      "05 Attention hybrid tuned",
+      "hybrid",
+      true,
+      false,
+      "enh_tuned",
+      "Technique"
+    ],
+    [
+      "06 Spearman hybrid tuned",
+      "hybrid",
+      false,
+      true,
+      "enh_tuned",
+      "Technique"
+    ],
+    [
+      "07 Full enhanced baseline",
+      "hybrid",
+      true,
+      true,
+      "default",
+      "Enhanced"
+    ],
+    [
+      "08 Full enhanced tuned",
+      "hybrid",
+      true,
+      true,
+      "enh_tuned",
+      "Enhanced + tuned"
+    ]
+  ],
+  "default_settings": {
+    "lookback": 30,
+    "units": 32,
+    "dropout": 0.1,
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "epochs": 50,
+    "patience": 7,
+    "spearman_k": 8,
+    "n_estimators": 180,
+    "max_depth": 2,
+    "xgb_learning_rate": 0.035,
+    "min_child_weight": 8,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "reg_lambda": 12.0,
+    "seed": 42
+  },
+  "previous_tuning_provenance": {
+    "base_tuned": {
+      "architecture": "LSTM-XGBoost",
+      "optimizer": "TPE",
+      "selected_training_cv_rmse": 1.4196565046247462,
+      "settings": {
+        "lookback": 30,
+        "units": 32,
+        "dropout": 0.1769782983859301,
+        "learning_rate": 0.0009823043153069295,
+        "batch_size": 32,
+        "epochs": 50,
+        "patience": 7,
+        "spearman_k": 8,
+        "n_estimators": 100,
+        "max_depth": 2,
+        "xgb_learning_rate": 0.010468986058538896,
+        "min_child_weight": 6,
+        "subsample": 0.85,
+        "colsample_bytree": 0.85,
+        "reg_lambda": 7.344308137767634,
+        "seed": 42
+      }
+    },
+    "enh_tuned": {
+      "architecture": "Attention-Spearman-LSTM-XGBoost",
+      "optimizer": "Random Search",
+      "selected_training_cv_rmse": 1.426113600933924,
+      "settings": {
+        "lookback": 30,
+        "units": 32,
+        "dropout": 0.26983851298409633,
+        "learning_rate": 0.0007616907478441681,
+        "batch_size": 32,
+        "epochs": 50,
+        "patience": 7,
+        "spearman_k": 12,
+        "n_estimators": 100,
+        "max_depth": 2,
+        "xgb_learning_rate": 0.010750512925563078,
+        "min_child_weight": 8,
+        "subsample": 0.85,
+        "colsample_bytree": 0.85,
+        "reg_lambda": 2.75074798128426,
+        "seed": 42
+      }
+    }
+  },
+  "target_definition": "future closing price at h trading sessions; log_return only for h=120",
+  "selection_rule": "minimum mean training-fold RMSE within each horizon",
+  "limitations": [
+    "Tuned configurations were originally optimized for one day, not each horizon",
+    "LSTM features reused in-sample for XGBoost fitting; possible two-stage overfitting",
+    "This selection does not prove performance on independent future prices"
+  ]
+}

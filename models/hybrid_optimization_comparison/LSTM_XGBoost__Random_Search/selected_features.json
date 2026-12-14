@@ -1,0 +1,23 @@
+[
+  "open",
+  "high",
+  "low",
+  "close",
+  "gpr",
+  "usd_index",
+  "us_crude_inventory",
+  "opec_production",
+  "close_lag_1",
+  "close_lag_3",
+  "close_lag_5",
+  "close_lag_10",
+  "ma_5",
+  "ma_10",
+  "ma_20",
+  "vol_5",
+  "vol_10",
+  "vol_20",
+  "return_1",
+  "intraday_range",
+  "open_to_close"
+]

@@ -1,0 +1,68 @@
+{
+  "study_start": "2013-01-02",
+  "study_end": "2025-03-31",
+  "target": "next Brent trading session close USD/barrel",
+  "brent_clean_rows": 3162,
+  "eligible_rows_before_purge": 3109,
+  "eligible_rows_after_purge": 3107,
+  "dropped_eligible_boundary_rows": 2,
+  "model_history_sessions": 30,
+  "information_availability": "ASSUMED delays, NOT verified actual publication timestamps",
+  "assumed_delay_days": {
+    "gpr": 1,
+    "usd_index": 1,
+    "us_crude_inventory": 7
+  },
+  "opec_rule": "production month assumed released 15th of following month",
+  "max_staleness_since_availability_days": {
+    "gpr": 14,
+    "usd_index": 14,
+    "us_crude_inventory": 28,
+    "opec_production": 90
+  },
+  "feature_columns": [
+    "open",
+    "high",
+    "low",
+    "close",
+    "gpr",
+    "usd_index",
+    "us_crude_inventory",
+    "opec_production"
+  ],
+  "split_summary": {
+    "train": {
+      "rows": 2175,
+      "first_feature_date": "2013-03-15",
+      "last_feature_date": "2021-08-17",
+      "first_target_date": "2013-03-18",
+      "last_target_date": "2021-08-18"
+    },
+    "validation": {
+      "rows": 309,
+      "first_feature_date": "2021-08-19",
+      "last_feature_date": "2022-10-26",
+      "first_target_date": "2021-08-20",
+      "last_target_date": "2022-10-27"
+    },
+    "test": {
+      "rows": 623,
+      "first_feature_date": "2022-10-28",
+      "last_feature_date": "2025-03-28",
+      "first_target_date": "2022-10-31",
+      "last_target_date": "2025-03-31"
+    }
+  },
+  "excluded_missing_or_stale_by_feature": {
+    "gpr": 1,
+    "usd_index": 1,
+    "us_crude_inventory": 7,
+    "opec_production": 52
+  },
+  "excluded_missing_target_rows": 1,
+  "important_limitations": [
+    "No provider-specific true release-date database is used. Historical leakage cannot be completely ruled out.",
+    "OHLC and external indicators are assumed available at the forecast origin (after the session close).",
+    "An independent, untouched final evaluation period is recommended when iterating on prior test results."
+  ]
+}

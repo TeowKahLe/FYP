@@ -1,0 +1,18 @@
+{
+  "lookback": 30,
+  "units": 32,
+  "dropout": 0.26983851298409633,
+  "learning_rate": 0.0007616907478441681,
+  "batch_size": 32,
+  "epochs": 35,
+  "patience": 7,
+  "spearman_k": 12,
+  "n_estimators": 100,
+  "max_depth": 2,
+  "xgb_learning_rate": 0.010750512925563078,
+  "min_child_weight": 8,
+  "subsample": 0.85,
+  "colsample_bytree": 0.85,
+  "reg_lambda": 2.75074798128426,
+  "seed": 42
+}

@@ -1,0 +1,52 @@
+# Brent Crude Oil Forecasting FYP
+# Hybrid LSTM-XGBoost Model
+# Python 3.12
+# ==========================================
+
+# Data Processing
+numpy>=1.26.4,<2.2
+pandas>=2.2.0,<3.0
+
+# Data Visualization
+matplotlib>=3.8.0,<4.0
+seaborn>=0.13.0,<0.14
+
+# Statistical Analysis and ARIMA
+scipy>=1.12.0,<2.0
+statsmodels>=0.14.0,<0.15
+
+# Machine Learning
+scikit-learn>=1.5.0,<2.0
+xgboost>=2.1.0,<4.0
+tensorflow
+
+# Deep Learning - LSTM
+torch>=2.5
+
+# Hyper Parameter
+optuna>=4.0
+
+# Excel File Support
+openpyxl>=3.1.0,<4.0
+xlrd>=2.0.1,<3.0
+
+# Model Saving and Loading
+joblib>=1.4.0,<2.0
+
+# Jupyter Notebook
+jupyterlab>=4.2.0,<5.0
+notebook>=7.2.0,<8.0
+ipykernel>=6.29.0,<7.0
+ipywidgets>=8.1.0,<9.0
+
+# Dashboard
+streamlit>=1.40.0,<2.0
+
+# Progress Bars
+tqdm>=4.66.0,<5.0
+
+# Interactive Dashboard Charts
+plotly>=5.24.0,<7.0
+
+# Financial Data Fetching
+yfinance>=0.2.60,<2.0

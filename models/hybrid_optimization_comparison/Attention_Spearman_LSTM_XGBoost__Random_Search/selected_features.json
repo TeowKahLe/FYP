@@ -1,0 +1,14 @@
+[
+  "high",
+  "low",
+  "close",
+  "us_crude_inventory",
+  "opec_production",
+  "close_lag_5",
+  "close_lag_10",
+  "ma_5",
+  "ma_10",
+  "ma_20",
+  "return_1",
+  "open_to_close"
+]
